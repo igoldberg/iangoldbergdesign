@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ian Goldberg — Designer</title>
+  <meta name="description" content="Designer and leader who uses design to improve people's lives.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="layout-stacked hover-videos">
+
+  <!-- =============================================
+       Nav — jessicaprost.xyz exact
+       Fixed top · name left · pill buttons right
+       Scroll-hides on scroll down, returns on up
+       ============================================= -->
+  <header class="site-nav" id="site-nav">
+    <a href="/" class="nav-name">Ian Goldberg</a>
+    <nav class="nav-pills">
+      <a href="images/Goldberg_Resume.pdf" class="nav-pill" target="_blank">Resume</a>
+      <a href="https://www.linkedin.com/in/ian-goldberg-48182311/" class="nav-pill" target="_blank">LinkedIn</a>
+      <a href="mailto:igoldberg87@gmail.com?subject=Hello!" class="nav-pill">Contact</a>
+    </nav>
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+
+  <!-- =============================================
+       Homepage
+       ============================================= -->
+  <main class="container">
+    <div class="columns">
+
+      <!-- Left column: H1 with expandable interaction
+           Interaction from jacobheftmann.com "Fractional leadership" section:
+           click triggers word-by-word typewriter reveal,
+           ① outline → ❶ filled on hover/open,
+           ↓ links reveal sub-paragraphs,
+           old paragraphs fade to gray -->
+      <div class="expandable-section" id="section-intro">
+        <div class="trigger">
+          <div class="trigger-icon">
+            <img src="images/smile.svg" alt="" class="trigger-number">
+          </div>
+          <div class="trigger-body">
+            <h1>I'm a designer, leader, and storyteller</h1>
+            <span class="content">
+              who thrives at the intersection of strategy, empathy, and craft.
+              <a href="#" class="expand-link">Tell me more.&nbsp;↓</a>
+            </span>
+          </div>
+        </div>
+
+        <span class="content sub-content" hidden>
+          I untangle complex, people-centered problems through a process of creativity, collaboration, and communication; designing simple, delightful solutions.
+          <a href="#" class="expand-link">What's your background?&nbsp;↓</a>
+        </span>
+
+        <span class="content sub-content" hidden>
+          With 15+ years of experience across agencies, startups, and large organizations, I build strong cross-functional partnerships and develop design talent while delivering polished, high-impact solutions.
+          <a href="#" class="expand-link">What excites you outside of design?&nbsp;↓</a>
+        </span>
+
+        <span class="content sub-content" hidden>
+          Marathon runner, food-obsessed, and an avid podcast listener.
+          <br><br>
+          My dedication to helping my community has played a major role in what I do, most recently volunteering with <a href="https://www.newyorkcares.org/" target="_blank" style="text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px;">New York Cares</a>.
+          <a href="mailto:igoldberg87@gmail.com?subject=Hello!" class="expand-link">Say hello&nbsp;↗</a>
+        </span>
+      </div>
+
+
+      <!-- Right column: selected work -->
+      <div class="work-column">
+        <div class="project-list">
+
+          <a href="zillow-signin.html" class="project-row">
+            <div class="project-image-wrap">
+              <video class="project-image" src="images/ZillowSignIn.mp4" poster="images/ZillowSignIn-poster.jpg" loop muted playsinline preload="metadata"></video>
+              <span class="project-pill">Zillow</span>
+            </div>
+            <div class="project-info">
+              <span class="project-title">Maturing sign-in at Zillow.</span>
+              <span class="project-arrow">→</span>
+            </div>
+          </a>
+
+          <a href="zillow-onboarding.html" class="project-row">
+            <div class="project-image-wrap">
+              <video class="project-image" src="images/ZillowOnboarding.mp4" poster="images/ZillowOnboarding-poster.jpg" loop muted playsinline preload="metadata"></video>
+              <span class="project-pill">Zillow</span>
+            </div>
+            <div class="project-info">
+              <span class="project-title">Understanding movers through onboarding.</span>
+              <span class="project-arrow">→</span>
+            </div>
+          </a>
+
+          <a href="ysb.html" class="project-row">
+            <div class="project-image-wrap">
+              <video class="project-image" src="images/YSB.mp4" poster="images/YSB-poster.jpg" loop muted playsinline preload="metadata"></video>
+              <span class="project-pill">Yahoo Small Business</span>
+            </div>
+            <div class="project-info">
+              <span class="project-title">Elevating a brand that helps small business owners succeed.</span>
+              <span class="project-arrow">→</span>
+            </div>
+          </a>
+
+          <a href="home-values.html" class="project-row">
+            <div class="project-image-wrap">
+              <video class="project-image zoom-media" src="images/HomeValues.mp4" poster="images/HomeValues-poster.jpg" loop muted playsinline preload="metadata"></video>
+              <span class="project-pill">Zillow</span>
+            </div>
+            <div class="project-info">
+              <span class="project-title">Acquiring users through organic search.</span>
+              <span class="project-arrow">→</span>
+            </div>
+          </a>
+
+          <a href="recycle-smart.html" class="project-row">
+            <div class="project-image-wrap">
+              <img class="project-image" src="images/RecycleSmart.jpg" alt="RecycleSmart">
+              <span class="project-pill">RecycleSmart</span>
+            </div>
+            <div class="project-info">
+              <span class="project-title">Making everyday recycling easier.</span>
+              <span class="project-arrow">→</span>
+            </div>
+          </a>
+
+          <a href="clipper.html" class="project-row">
+            <div class="project-image-wrap">
+              <video class="project-image zoom-media-sm" src="images/Clipper.mp4" poster="images/Clipper-poster.jpg" loop muted playsinline preload="metadata"></video>
+              <span class="project-pill">Clipper</span>
+            </div>
+            <div class="project-info">
+              <span class="project-title">A campaign to connect Bay Area transit riders.</span>
+              <span class="project-arrow">→</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; Grooving with Claude Code and Cursor.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

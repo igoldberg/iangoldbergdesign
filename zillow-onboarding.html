@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zillow Onboarding — Ian Goldberg</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Nav -->
+  <header class="site-nav" id="site-nav">
+    <a href="index.html" class="nav-name nav-back"><span class="nav-back-arrow">←</span>Ian Goldberg</a>
+    <nav class="nav-pills">
+      <a href="images/Goldberg_Resume.pdf" class="nav-pill" target="_blank">Resume</a>
+      <a href="https://www.linkedin.com/in/ian-goldberg-48182311/" class="nav-pill" target="_blank">LinkedIn</a>
+      <a href="mailto:igoldberg87@gmail.com?subject=Hello!" class="nav-pill">Contact</a>
+    </nav>
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main class="ppage">
+    <div class="ppage-inner">
+
+      <!-- Full-width hero -->
+      <div class="ppage-showcase ppage-hero ppage-full-span">
+        <video class="ppage-showcase-media" src="images/ZillowOnboarding.mp4" autoplay loop muted playsinline></video>
+      </div>
+
+      <!-- Left sidebar -->
+      <aside class="ppage-sidebar">
+        <span class="ppage-pill">Zillow</span>
+        <div class="ppage-meta">
+          <div class="ppage-meta-item">
+            <span class="ppage-meta-label">My Role</span>
+            <span class="ppage-meta-value">Lead Product Designer</span>
+          </div>
+          <div class="ppage-meta-item">
+            <span class="ppage-meta-label">Team</span>
+            <span class="ppage-meta-value">Brian Keffeler, Product</span>
+            <span class="ppage-meta-value">Serena Ye, Product Design</span>
+            <span class="ppage-meta-value">Devin Wallace, UX Research</span>
+            <span class="ppage-meta-value">Maryann Stockard, Marketing</span>
+            <span class="ppage-meta-value" style="margin-top: 8px;">Other high-impact partners including Engineering and Data Science teams.</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Scrollable right content -->
+      <div class="ppage-content">
+
+        <div class="ppage-text-group">
+          <h2 class="ppage-section-title">Understanding movers through onboarding</h2>
+
+          <div class="ppage-text-section">
+            <span class="ppage-meta-label">Challenge</span>
+            <p class="ppage-body">Zillow's way of collecting customer data was inconsistent and ineffective. How might we provide relevant, personalized experiences that adapt to each customer's context, needs, and stage, creating trust and transparency for customers?</p>
+          </div>
+
+          <div class="ppage-text-section">
+            <span class="ppage-meta-label">Solution</span>
+            <p class="ppage-body">Linking the setup flow to a meaningful "aha" moment will encourage customers to sign-in and complete onboarding, helping them quickly understand and realize Zillow's value.</p>
+          </div>
+        </div>
+
+        <!-- Showcase -->
+        <div class="ppage-showcase">
+          <img class="ppage-showcase-media" src="images/ZillowOnboarding2.jpg" alt="Zillow Onboarding">
+        </div>
+
+        <div class="ppage-text-group">
+          <span class="ppage-meta-label">Process</span>
+          <div class="ppage-text-section">
+            <p class="ppage-body">Through rapidly exploration, and diving into comparative research, the team sought to balance personalization for the customer with engineering feasibility.</p>
+          </div>
+        </div>
+
+        <!-- Showcase -->
+        <div class="ppage-showcase">
+          <video class="ppage-showcase-media" src="images/ZillowOnboarding3.mp4" autoplay loop muted playsinline></video>
+        </div>
+
+        <div class="ppage-text-group">
+          <span class="ppage-meta-label">Visual Explorations</span>
+          <div class="ppage-text-section">
+            <p class="ppage-body">Post MVP, the team explored visual mechanisms that elevated the prompt while also not distracting from the page's main calls to action. We also tested new triggers like dwell time.</p>
+          </div>
+        </div>
+
+        <!-- Showcase -->
+        <div class="ppage-showcase">
+          <img class="ppage-showcase-media" src="images/ZillowOnboarding4.jpg" alt="Zillow Onboarding">
+        </div>
+
+        <div class="ppage-text-group">
+          <span class="ppage-meta-label">Next Steps</span>
+          <div class="ppage-text-section">
+            <p class="ppage-body">As a next step, we continued to iterate the visual design of the onboarding experience. Bringing a bolder, more illustrative design to each step.</p>
+          </div>
+        </div>
+
+        <div class="ppage-text-group">
+          <span class="ppage-meta-label">Results</span>
+          <div class="ppage-text-section">
+            <p class="ppage-body">Introducing onboarding, led to a:</p>
+            <ul>
+              <li class="ppage-stat">17% increase in home saves</li>
+              <li class="ppage-stat">6% increase in sign-ins</li>
+              <li class="ppage-stat">12% increase in registrations</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Next project -->
+        <div class="ppage-next-wrap">
+          <a href="recycle-smart.html" class="ppage-next">
+            <span class="ppage-next-label">Next project</span>
+            <span class="ppage-next-title">Making everyday recycling easier. →</span>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    <div class="lightbox-media-wrap" id="lightbox-media-wrap"></div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; Grooving with Claude Code and Cursor.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>

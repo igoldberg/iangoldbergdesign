@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acquiring users through organic search — Ian Goldberg</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Nav -->
+  <header class="site-nav" id="site-nav">
+    <a href="index.html" class="nav-name nav-back"><span class="nav-back-arrow">←</span>Ian Goldberg</a>
+    <nav class="nav-pills">
+      <a href="images/Goldberg_Resume.pdf" class="nav-pill" target="_blank">Resume</a>
+      <a href="https://www.linkedin.com/in/ian-goldberg-48182311/" class="nav-pill" target="_blank">LinkedIn</a>
+      <a href="mailto:igoldberg87@gmail.com?subject=Hello!" class="nav-pill">Contact</a>
+    </nav>
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main class="ppage">
+    <div class="ppage-inner">
+
+      <!-- Full-width hero -->
+      <div class="ppage-showcase ppage-hero ppage-full-span">
+        <video class="ppage-showcase-media zoom-media" src="images/HomeValues.mp4" autoplay loop muted playsinline></video>
+      </div>
+
+      <!-- Left sidebar -->
+      <aside class="ppage-sidebar">
+        <span class="ppage-pill">Zillow</span>
+        <div class="ppage-meta">
+          <div class="ppage-meta-item">
+            <span class="ppage-meta-label">My Role</span>
+            <span class="ppage-meta-value">Lead Product Designer</span>
+          </div>
+          <div class="ppage-meta-item">
+            <span class="ppage-meta-label">Team</span>
+            <span class="ppage-meta-value">Juliano Lopez, Product</span>
+            <span class="ppage-meta-value">Maryann Stockard, Marketing</span>
+            <span class="ppage-meta-value" style="margin-top: 8px;">Other high-impact partners including Engineering and Data Science teams.</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Scrollable right content -->
+      <div class="ppage-content">
+
+        <div class="ppage-text-group">
+          <h2 class="ppage-section-title">Acquiring users through organic search</h2>
+
+          <!-- Challenge -->
+          <div class="ppage-text-section">
+            <span class="ppage-meta-label">Challenge</span>
+            <p class="ppage-body">Zillow's Home Values pages drove significant organic search traffic, but thin, low quality content meant users landed and left immediately. The double failure: high bounce rates and declining page rank, compounding over time.</p>
+            <p class="ppage-body">The opportunity was to transform these pages into genuine market education resources, meeting users at a moment in their home search and giving them a reason to stay and engage.</p>
+          </div>
+
+          <!-- Solution -->
+          <div class="ppage-text-section">
+            <span class="ppage-meta-label">Solution</span>
+            <p class="ppage-body">Redesign Zillow's Home Values pages to deliver the market intelligence users were actually searching for; surfacing richer neighborhood data, local market trends, and key takeaways through new content modules. Alongside the educational content, we introduced connection points to local agents and home loan officers, turning a high-intent but previously dead-end page into an engagement surface.</p>
+          </div>
+        </div>
+
+        <!-- Showcase -->
+        <div class="ppage-showcase">
+          <img class="ppage-showcase-media" src="images/HomeValues2.jpg" alt="Zillow Home Values">
+        </div>
+
+        <!-- Showcase -->
+        <div class="ppage-showcase">
+          <img class="ppage-showcase-media" src="images/HomeValues4.jpg" alt="Zillow Home Values">
+        </div>
+
+        <div class="ppage-text-section">
+          <p class="ppage-body">Visually, we introduced an illustrative style with a clearer hierarchy of data in addition to the new modules.</p>
+        </div>
+
+        <!-- Showcase -->
+        <div class="ppage-showcase">
+          <img class="ppage-showcase-media" src="images/HomeValues3.jpg" alt="Zillow Home Values">
+        </div>
+
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Early Sketches</span>
+          <p class="ppage-body">In early iterations, we explored a range of directions from data driven layouts that resembled other Zillow pages, connecting the Home Values page to a user's search, to the more illustrative-based direction we landed on.</p>
+        </div>
+
+        <!-- Showcase -->
+        <div class="ppage-showcase">
+          <video class="ppage-showcase-media" src="images/HomeValues5.mp4" autoplay loop muted playsinline></video>
+        </div>
+
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Final Design</span>
+          <p class="ppage-body">We treated the data as a story, introducing modules like market temperature and agent connections to help users move from passive research to confident next steps, while building trust in Zillow's home value index along the way.</p>
+        </div>
+
+        <!-- Next project -->
+        <div class="ppage-next-wrap">
+          <a href="zillow-signin.html" class="ppage-next">
+            <span class="ppage-next-label">Next project</span>
+            <span class="ppage-next-title">Maturing sign-in at Zillow. →</span>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    <div class="lightbox-media-wrap" id="lightbox-media-wrap"></div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; Grooving with Claude Code and Cursor.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>
