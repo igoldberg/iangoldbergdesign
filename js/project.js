@@ -9,6 +9,8 @@ document.addEventListener('DOMContentLoaded', function () {
     if (!sidebar || !challenge) return;
 
     sidebar.style.paddingTop = '0';
+    // Single-column phone layout: nothing to align against
+    if (window.matchMedia('(max-width: 767px)').matches) return;
     const offset = Math.max(0,
       challenge.getBoundingClientRect().top + window.scrollY -
       sidebar.getBoundingClientRect().top - window.scrollY
@@ -38,8 +40,26 @@ document.addEventListener('DOMContentLoaded', function () {
 
   if (!lightbox) return;
 
+  let opener = null;
+  lightbox.setAttribute('role', 'dialog');
+  lightbox.setAttribute('aria-modal', 'true');
+  lightbox.setAttribute('aria-label', 'Enlarged media');
+
   // Open lightbox when a showcase is clicked
   document.querySelectorAll('.ppage-showcase:not(.ppage-hero)').forEach(function (showcase) {
+    showcase.setAttribute('tabindex', '0');
+    showcase.setAttribute('role', 'button');
+    const media = showcase.querySelector('img, video');
+    const label = media && (media.getAttribute('alt') || media.getAttribute('aria-label'));
+    showcase.setAttribute('aria-label', label ? 'Enlarge: ' + label : 'Enlarge image');
+
+    showcase.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        showcase.click();
+      }
+    });
+
     showcase.addEventListener('click', function () {
       const source = showcase.querySelector('img, video');
       if (!source) return;
@@ -54,6 +74,7 @@ document.addEventListener('DOMContentLoaded', function () {
         video.muted     = true;
         video.playsInline = true;
         video.controls  = false;
+        video.setAttribute('aria-label', source.getAttribute('aria-label') || '');
         mediaWrap.appendChild(video);
       } else {
         const img = document.createElement('img');
@@ -64,6 +85,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
       lightbox.hidden = false;
       document.body.style.overflow = 'hidden';
+      opener = showcase;
+      closeBtn.focus();
     });
   });
 
@@ -77,13 +100,20 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // Close on Escape key
   document.addEventListener('keydown', function (e) {
+    if (lightbox.hidden) return;
     if (e.key === 'Escape') closeLightbox();
+    // Close button is the only control, so keep focus on it
+    if (e.key === 'Tab') {
+      e.preventDefault();
+      closeBtn.focus();
+    }
   });
 
   function closeLightbox() {
     lightbox.hidden = true;
     mediaWrap.innerHTML = '';
     document.body.style.overflow = '';
+    if (opener) opener.focus();
   }
 
 });
