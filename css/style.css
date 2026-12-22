@@ -503,6 +503,15 @@ body {
   min-width: 0;
 }
 
+/* Earlier work — label that separates older projects */
+.earlier-label {
+  margin-top: 64px;
+}
+
+.layout-stacked .earlier-list {
+  padding-top: 0;
+}
+
 /* ------------------------------------------------
    Footer
    ------------------------------------------------ */
