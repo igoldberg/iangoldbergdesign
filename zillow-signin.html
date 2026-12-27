@@ -19,6 +19,7 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/signin-demo.css">
 </head>
 <body>
 
@@ -38,9 +39,106 @@
   <main class="ppage">
     <div class="ppage-inner">
 
-      <!-- Full-width hero -->
-      <div class="ppage-showcase ppage-hero ppage-full-span">
-        <video aria-label="Redesigned Zillow sign-in on a phone" class="ppage-showcase-media" src="images/ZillowSignIn.mp4" autoplay loop muted playsinline></video>
+      <!-- Full-width hero: the passwordless flow, built in code -->
+      <div class="ppage-hero ppage-full-span sf" aria-label="Demo of the passwordless sign-in flow">
+        <div class="sf-device" aria-hidden="true">
+          <div class="sf-phone">
+            <div class="sf-screen is-active">
+              <div class="si-el si-status" style="font-size:16em;left:0.000em;top:0.000em;width:23.000em;height:3.250em"><span>9:41</span><span class="si-icons"><svg viewBox="0 0 48 14" width="100%" fill="currentColor" aria-hidden="true"><path d="M0 10h3v3H0zM5 7h3v6H5zM10 4h3v9h-3zM15 1h3v12h-3z"/><path d="M29 13l-3-3.3a4.4 4.4 0 016 0zM23.6 7a8 8 0 0110.800 0l-1.700 1.800a5.6 5.6 0 00-7.400 0zM21 4.200a12 12 0 0116 0l-1.700 1.800a9.5 9.5 0 00-12.600 0z"/><rect x="40" y="3" width="8" height="10" rx="0" opacity="0"/></svg><span class="si-battery"></span></span></div>
+              <div class="si-el sf-island" style="font-size:1em;left:121.000em;top:10.000em;width:126.000em;height:36.000em"></div>
+              <div class="si-el si-urlbar" style="font-size:11em;left:0.000em;top:68.091em;width:33.455em;height:4.455em">zillow.com</div>
+              <div class="si-el sf-menu" style="font-size:1em;left:17.000em;top:77.000em;width:20.000em;height:16.000em"></div>
+              <div class="si-el sf-brand" style="font-size:15em;left:0.000em;top:4.667em;width:24.533em;height:2.000em"><img src="images/signin/logo.png" alt=""><span>HomeLoans</span></div>
+              <div class="si-el si-rule" style="font-size:1em;left:0.000em;top:112.000em;width:368.000em;height:1.000em"></div>
+              <div class="si-el si-bold" style="font-size:20em;left:0.000em;top:6.950em;width:18.400em;height:2.000em">Get a clearer picture of</div>
+              <div class="si-el si-bold" style="font-size:20em;left:0.000em;top:8.500em;width:18.400em;height:2.000em">your finances</div>
+              <div class="si-el " style="font-size:14em;left:0.000em;top:16.214em;width:26.286em;height:2.000em">Find out if you pre-qualify for a home loan in <b>&nbsp;as</b></div>
+              <div class="si-el " style="font-size:14em;left:0.000em;top:17.857em;width:26.286em;height:2.000em"><b>little as 5 minutes.*</b>&nbsp;Pre-qualification will not</div>
+              <div class="si-el " style="font-size:14em;left:0.000em;top:19.500em;width:26.286em;height:2.000em">impact your credit score.</div>
+              <div class="si-el sf-panel" style="font-size:1em;left:6.000em;top:345.000em;width:348.000em;height:119.000em"></div>
+              <button class="si-el si-blue si-button sf-go" style="font-size:15em;left:2.400em;top:24.000em;width:19.133em;height:2.800em" type="button" tabindex="-1">Get pre-qualified</button>
+              <div class="si-el " style="font-size:11em;left:0.000em;top:37.545em;width:33.455em;height:2.000em">Your information is safe and secure with us.</div>
+              <div class="si-el sf-under si-navy" style="font-size:11em;left:0.000em;top:39.000em;width:33.455em;height:2.000em">Learn more about our privacy policy</div>
+              <div class="si-el si-rule" style="font-size:1em;left:16.000em;top:510.000em;width:336.000em;height:1.000em"></div>
+              <div class="si-el si-bold" style="font-size:20em;left:0.000em;top:27.700em;width:18.400em;height:2.000em">Why get</div>
+              <div class="si-el si-bold" style="font-size:20em;left:0.000em;top:29.150em;width:18.400em;height:2.000em">pre-qualified?</div>
+              <div class="si-el sf-dot" style="font-size:12em;left:14.417em;top:53.667em;width:1.833em;height:1.833em">1</div>
+              <div class="si-el si-bold" style="font-size:14em;left:0.000em;top:48.571em;width:26.286em;height:2.000em">Know what’s in your budget</div>
+              <div class="si-el " style="font-size:13em;left:0.000em;top:54.615em;width:28.308em;height:2.000em">Shop with confidence knowing that</div>
+              <div class="si-el " style="font-size:13em;left:0.000em;top:56.385em;width:28.308em;height:2.000em">you pre-qualify for a home loan.</div>
+            </div>
+            <div class="sf-screen">
+              <div class="si-el si-status" style="font-size:16em;left:0.000em;top:0.000em;width:23.000em;height:3.250em"><span>9:41</span><span class="si-icons"><svg viewBox="0 0 48 14" width="100%" fill="currentColor" aria-hidden="true"><path d="M0 10h3v3H0zM5 7h3v6H5zM10 4h3v9h-3zM15 1h3v12h-3z"/><path d="M29 13l-3-3.3a4.4 4.4 0 016 0zM23.6 7a8 8 0 0110.800 0l-1.700 1.800a5.6 5.6 0 00-7.400 0zM21 4.200a12 12 0 0116 0l-1.700 1.800a9.5 9.5 0 00-12.600 0z"/><rect x="40" y="3" width="8" height="10" rx="0" opacity="0"/></svg><span class="si-battery"></span></span></div>
+              <div class="si-el sf-island" style="font-size:1em;left:121.000em;top:10.000em;width:126.000em;height:36.000em"></div>
+              <div class="si-el si-urlbar" style="font-size:11em;left:0.000em;top:68.091em;width:33.455em;height:4.455em">zillow.com</div>
+              <img class="si-el" src="images/signin/logo.png" alt="" style="left:39em;top:139em;width:111em">
+              <div class="si-el si-left si-heavy" style="font-size:19em;left:2.158em;top:9.632em;width:10.526em;height:2.000em">Sign in</div>
+              <div class="si-el si-field sf-input" style="font-size:16em;left:2.562em;top:17.188em;width:17.812em;height:2.875em"><span data-type="beth@gmail.com" data-empty="Email address">Email address</span></div>
+              <button class="si-el si-disabled si-button sf-go" style="font-size:14em;left:2.929em;top:24.000em;width:20.357em;height:3.214em" type="button" tabindex="-1">Continue</button>
+              <div class="si-el si-left" style="font-size:14em;left:2.929em;top:28.143em;width:20.357em;height:2.000em">New to Zillow? <span class="si-link">Create account</span></div>
+              <div class="si-el si-or" style="font-size:14em;left:2.929em;top:31.857em;width:20.357em;height:2.000em">OR</div>
+              <div class="si-el si-social" style="font-size:14em;left:2.929em;top:35.929em;width:20.357em;height:3.214em"><img src="images/signin/google.png" alt="">Continue with Google</div>
+              <div class="si-el si-social" style="font-size:14em;left:2.929em;top:40.286em;width:20.357em;height:3.214em"><img src="images/signin/apple.png" alt="">Continue with Apple</div>
+              <div class="si-el si-social" style="font-size:14em;left:2.929em;top:44.571em;width:20.357em;height:3.214em"><img src="images/signin/facebook.png" alt="">Continue with Facebook</div>
+            </div>
+            <div class="sf-screen">
+              <div class="si-el si-status" style="font-size:16em;left:0.000em;top:0.000em;width:23.000em;height:3.250em"><span>9:41</span><span class="si-icons"><svg viewBox="0 0 48 14" width="100%" fill="currentColor" aria-hidden="true"><path d="M0 10h3v3H0zM5 7h3v6H5zM10 4h3v9h-3zM15 1h3v12h-3z"/><path d="M29 13l-3-3.3a4.4 4.4 0 016 0zM23.6 7a8 8 0 0110.800 0l-1.700 1.800a5.6 5.6 0 00-7.400 0zM21 4.200a12 12 0 0116 0l-1.700 1.800a9.5 9.5 0 00-12.600 0z"/><rect x="40" y="3" width="8" height="10" rx="0" opacity="0"/></svg><span class="si-battery"></span></span></div>
+              <div class="si-el sf-island" style="font-size:1em;left:121.000em;top:10.000em;width:126.000em;height:36.000em"></div>
+              <div class="si-el si-urlbar" style="font-size:11em;left:0.000em;top:68.091em;width:33.455em;height:4.455em">zillow.com</div>
+              <img class="si-el" src="images/signin/logo.png" alt="" style="left:39em;top:139em;width:111em">
+              <div class="si-el si-left si-heavy" style="font-size:19em;left:1.737em;top:9.789em;width:15.421em;height:2.000em">Check your email</div>
+              <div class="si-el si-left" style="font-size:14em;left:2.357em;top:15.929em;width:20.929em;height:2.000em">Enter the one-time code we</div>
+              <div class="si-el si-left" style="font-size:14em;left:2.357em;top:17.643em;width:20.929em;height:2.000em">emailed you.</div>
+              <div class="si-el si-field sf-filled" style="font-size:15em;left:2.200em;top:20.200em;width:19.533em;height:3.133em">beth@gmail.com<span class="si-link sf-end">Edit</span></div>
+              <div class="si-el si-field sf-input" style="font-size:15em;left:2.200em;top:24.400em;width:19.533em;height:3.133em"><span data-type="••••••" data-empty="6-digit code">6-digit code</span></div>
+              <button class="si-el si-disabled si-button sf-go" style="font-size:13em;left:2.538em;top:33.000em;width:22.538em;height:3.462em" type="button" tabindex="-1">Sign in</button>
+              <div class="si-el si-left" style="font-size:13em;left:2.538em;top:36.923em;width:22.538em;height:2.000em">Didn’t get a code? <span class="si-link">Try again</span></div>
+            </div>
+            <div class="sf-screen">
+              <div class="si-el si-status" style="font-size:16em;left:0.000em;top:0.000em;width:23.000em;height:3.250em"><span>9:41</span><span class="si-icons"><svg viewBox="0 0 48 14" width="100%" fill="currentColor" aria-hidden="true"><path d="M0 10h3v3H0zM5 7h3v6H5zM10 4h3v9h-3zM15 1h3v12h-3z"/><path d="M29 13l-3-3.3a4.4 4.4 0 016 0zM23.6 7a8 8 0 0110.800 0l-1.700 1.800a5.6 5.6 0 00-7.400 0zM21 4.200a12 12 0 0116 0l-1.700 1.800a9.5 9.5 0 00-12.600 0z"/><rect x="40" y="3" width="8" height="10" rx="0" opacity="0"/></svg><span class="si-battery"></span></span></div>
+              <div class="si-el sf-island" style="font-size:1em;left:121.000em;top:10.000em;width:126.000em;height:36.000em"></div>
+              <div class="si-el si-urlbar" style="font-size:11em;left:0.000em;top:68.091em;width:33.455em;height:4.455em">zillow.com</div>
+              <div class="si-el sf-menu" style="font-size:1em;left:17.000em;top:77.000em;width:20.000em;height:16.000em"></div>
+              <div class="si-el sf-brand" style="font-size:15em;left:0.000em;top:4.667em;width:24.533em;height:2.000em"><img src="images/signin/logo.png" alt=""><span>HomeLoans</span></div>
+              <div class="si-el si-rule" style="font-size:1em;left:0.000em;top:112.000em;width:368.000em;height:1.000em"></div>
+              <div class="si-el si-left si-heavy" style="font-size:22em;left:0.455em;top:5.955em;width:15.909em;height:2.000em">Congrats, Beth!</div>
+              <div class="si-el si-left si-heavy" style="font-size:22em;left:0.455em;top:7.273em;width:15.909em;height:2.000em">You’ve been prequalified</div>
+              <div class="si-el si-left" style="font-size:14em;left:0.714em;top:14.857em;width:25.000em;height:2.000em">Your pre-qualification amount is based on</div>
+              <div class="si-el si-left" style="font-size:14em;left:0.714em;top:16.643em;width:25.000em;height:2.000em">your self-reported budget, income, assets,</div>
+              <div class="si-el si-left" style="font-size:14em;left:0.714em;top:18.357em;width:25.000em;height:2.000em">and a soft-credit check.</div>
+              <div class="si-el sf-summary" style="font-size:1em;left:0.000em;top:307.000em;width:368.000em;height:144.000em"></div>
+              <div class="si-el sf-house" style="font-size:1em;left:163.000em;top:322.000em;width:42.000em;height:44.000em"><svg viewBox="0 0 42 44" width="100%" aria-hidden="true"><path d="M21 2L3 17v25h36V17z" fill="#dbe8ff" stroke="#1d4f9c" stroke-width="3" stroke-linejoin="round"/><circle cx="21" cy="27" r="9" fill="#e7a93c"/><text x="21" y="32" font-size="13" font-weight="700" text-anchor="middle" fill="#5a3b00">$</text></svg></div>
+              <div class="si-el si-bold si-muted" style="font-size:14em;left:0.000em;top:26.500em;width:26.286em;height:2.000em">Home price</div>
+              <div class="si-el si-bold" style="font-size:21em;left:0.000em;top:18.952em;width:17.524em;height:2.000em">Up to $691,091</div>
+              <div class="si-el si-left si-bold si-muted" style="font-size:14em;left:0.857em;top:33.786em;width:14.286em;height:2.000em">Key details</div>
+              <div class="si-el sf-card " style="font-size:14em;left:0.857em;top:36.357em;width:24.571em;height:6.143em"><div><span>Monthly payment</span><strong>$5,500</strong></div><i>›</i></div>
+              <div class="si-el sf-card sf-tint" style="font-size:14em;left:0.857em;top:43.214em;width:24.571em;height:6.143em"><div><span>Upfront costs</span><strong>$40,000</strong></div><i>›</i></div>
+              <div class="si-el sf-card " style="font-size:14em;left:0.857em;top:50.071em;width:24.571em;height:6.143em"><div><span>Loan Amount</span><strong>$670,577</strong></div><i>›</i></div>
+            </div>
+            <div class="sf-screen">
+              <div class="si-el si-status" style="font-size:16em;left:0.000em;top:0.000em;width:23.000em;height:3.250em"><span>9:41</span><span class="si-icons"><svg viewBox="0 0 48 14" width="100%" fill="currentColor" aria-hidden="true"><path d="M0 10h3v3H0zM5 7h3v6H5zM10 4h3v9h-3zM15 1h3v12h-3z"/><path d="M29 13l-3-3.3a4.4 4.4 0 016 0zM23.6 7a8 8 0 0110.800 0l-1.700 1.800a5.6 5.6 0 00-7.400 0zM21 4.200a12 12 0 0116 0l-1.700 1.800a9.5 9.5 0 00-12.600 0z"/><rect x="40" y="3" width="8" height="10" rx="0" opacity="0"/></svg><span class="si-battery"></span></span></div>
+              <div class="si-el sf-island" style="font-size:1em;left:121.000em;top:10.000em;width:126.000em;height:36.000em"></div>
+              <img class="si-el" src="images/signin/logo.png" alt="" style="left:37em;top:149em;width:111em">
+              <div class="si-el si-left si-heavy" style="font-size:19em;left:1.947em;top:9.579em;width:14.842em;height:2.000em">Verify it’s you</div>
+              <div class="si-el si-left" style="font-size:14em;left:2.643em;top:16.143em;width:21.429em;height:2.000em">Quickly and securely confirm your</div>
+              <div class="si-el si-left" style="font-size:14em;left:2.643em;top:17.714em;width:21.429em;height:2.000em">identity with Face ID or your fingerprint.</div>
+              <div class="si-el si-button si-blue" style="font-size:14em;left:2.643em;top:21.714em;width:20.143em;height:3.286em">Continue</div>
+              <div class="si-el si-left si-link sf-flat" style="font-size:14em;left:2.643em;top:25.857em;width:20.143em;height:2.000em">Or use a password</div>
+              <div class="si-el sf-scrim" style="font-size:1em;left:0.000em;top:0.000em;width:368.000em;height:464.000em"></div>
+              <div class="sf-sheet"><div class="si-el sf-sheetbg" style="font-size:1em;left:0.000em;top:464.000em;width:368.000em;height:334.000em"></div><div class="si-el si-left si-bold" style="font-size:15em;left:0.933em;top:31.533em;width:10.000em;height:2.000em">Sign In</div><div class="si-el sf-close" style="font-size:13em;left:25.769em;top:36.462em;width:1.538em;height:1.538em">×</div><div class="si-el sf-face" style="font-size:1em;left:160.000em;top:514.000em;width:48.000em;height:48.000em"><svg viewBox="0 0 48 48" width="100%" fill="none" stroke="#1668e3" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path class="sf-corners" d="M3 14V8a5 5 0 015-5h6M34 3h6a5 5 0 015 5v6M45 34v6a5 5 0 01-5 5h-6M14 45H8a5 5 0 01-5-5v-6"/><g class="sf-smile"><path d="M15 18v4M33 18v4M25 18v9h-3M16 32q8 7 16 0"/></g><path class="sf-check" d="M13 25l8 8 15-17" stroke-width="4"/></svg></div><div class="si-el si-heavy" style="font-size:18em;left:0.000em;top:32.056em;width:20.444em;height:2.000em">Use Face ID to sign in?</div><div class="si-el " style="font-size:14em;left:0.000em;top:43.929em;width:26.286em;height:2.000em">A passkey for “email” will be saved in</div><div class="si-el " style="font-size:14em;left:0.000em;top:45.500em;width:26.286em;height:2.000em">Passwords and available on all your devices.</div><button class="si-el si-blue si-button sf-go" style="font-size:14em;left:7.286em;top:49.500em;width:11.429em;height:3.286em" type="button" tabindex="-1">Continue</button><div class="si-el sf-home" style="font-size:1em;left:118.000em;top:780.000em;width:132.000em;height:5.000em"></div></div>
+            </div>
+          </div>
+        </div>
+        <p class="sf-caption">A borrower starts pre-qualification on Zillow Home Loans.</p>
+        <div class="sf-controls">
+          <div class="sf-steps" role="group" aria-label="Steps in the flow">
+            <button type="button" class="sf-step" data-caption="A borrower starts pre-qualification on Zillow Home Loans." aria-current="step">Start</button>
+            <button type="button" class="sf-step" data-caption="Identifier first: only an email is asked for." aria-current="false">Email</button>
+            <button type="button" class="sf-step" data-caption="A one-time passcode replaces the password." aria-current="false">Code</button>
+            <button type="button" class="sf-step" data-caption="Signed in and pre-qualified." aria-current="false">Success</button>
+            <button type="button" class="sf-step" data-caption="What came next: passkeys, launched in December 2025." aria-current="false">Passkey</button>
+          </div>
+        </div>
       </div>
 
       <!-- Left sidebar -->
@@ -68,57 +166,118 @@
         <div class="ppage-text-group">
           <h1 class="ppage-section-title">Bringing passwordless <span class="nowrap">sign-in</span> to Zillow</h1>
 
-          <!-- Challenge -->
           <div class="ppage-text-section">
-            <span class="ppage-meta-label">Challenge</span>
-            <p class="ppage-body">Zillow used sign-in unconventionally. This hurt customers. Experiences weren't personalized or connected, making forward progress for customers difficult and fragmented, and data was not always protected.</p>
+            <span class="ppage-meta-label">The stakes</span>
+            <p class="ppage-body">Zillow had about 158M unique visits a week and 22 different sign-in moments, yet 80% of users never signed in.</p>
           </div>
 
-          <!-- Solution -->
           <div class="ppage-text-section">
-            <span class="ppage-meta-label">Solution</span>
-            <p class="ppage-body">Migrate 100% of Zillow to a more secure platform that:</p>
-            <ul class="ppage-list">
-              <li>Personalizes customer experiences and eliminates unnecessary disruptions</li>
-              <li>Protects customer data</li>
-              <li>Sets Zillow up for success</li>
-            </ul>
+            <span class="ppage-meta-label">Challenge</span>
+            <p class="ppage-body">Experiences weren’t personalized or connected. That made moving forward difficult and fragmented, and customer data wasn’t always protected.</p>
+          </div>
+
+          <div class="ppage-text-section">
+            <span class="ppage-meta-label">Goal</span>
+            <p class="ppage-body">Move all of Zillow to one more secure identity platform that removes unnecessary interruptions, protects customer data and makes way for passkeys.</p>
           </div>
         </div>
 
-        <!-- Showcase -->
-        <div class="ppage-showcase">
-          <img class="ppage-showcase-media" src="images/ZillowSignIn2.jpg" alt="Original and redesigned sign-in, showing direct messaging, identifier-first entry and cleaner social buttons">
+        <!-- Before / after -->
+        <div class="si" data-view="after">
+          <div class="si-bar">
+            <div class="si-toggle" role="group" aria-label="Compare sign-in screens">
+              <button type="button" data-view="before" aria-pressed="false">Original</button>
+              <button type="button" data-view="after" aria-pressed="true">Redesign</button>
+            </div>
+            <span class="si-hint">Select a number for detail</span>
+          </div>
+          <div class="si-stage">
+            <div class="si-device">
+              <div class="si-phone">
+                <div class="si-screen si-before" role="img" aria-label="Original sign-in screen with sign in and new account tabs, email and password fields, and three differently colored social buttons">
+                  <div class="si-el si-status" style="font-size:16em;left:0.000em;top:0.000em;width:23.000em;height:3.125em"><span>9:41</span><span class="si-icons"><svg viewBox="0 0 48 14" width="100%" fill="currentColor" aria-hidden="true"><path d="M0 10h3v3H0zM5 7h3v6H5zM10 4h3v9h-3zM15 1h3v12h-3z"/><path d="M29 13l-3-3.3a4.4 4.4 0 016 0zM23.6 7a8 8 0 0110.800 0l-1.700 1.800a5.6 5.6 0 00-7.400 0zM21 4.200a12 12 0 0116 0l-1.700 1.800a9.5 9.5 0 00-12.600 0z"/><rect x="40" y="3" width="8" height="10" rx="0" opacity="0"/></svg><span class="si-battery"></span></span></div>
+                  <div class="si-el si-urlbar" style="font-size:11em;left:0.000em;top:68.091em;width:33.455em;height:4.455em">zillow.com</div>
+                  <div class="si-el si-serif" style="font-size:22em;left:0.000em;top:5.182em;width:16.727em;height:2.000em">Welcome to Zillow</div>
+                  <div class="si-el si-left" style="font-size:16em;left:1.875em;top:10.688em;width:3.750em;height:2.000em">Sign in</div>
+                  <div class="si-el si-left" style="font-size:16em;left:6.562em;top:10.688em;width:7.500em;height:2.000em">New account</div>
+                  <div class="si-el si-underline" style="font-size:1em;left:15.000em;top:210.000em;width:75.000em;height:4.000em"></div>
+                  <div class="si-el si-rule" style="font-size:1em;left:15.000em;top:213.000em;width:336.000em;height:1.000em"></div>
+                  <div class="si-el si-left si-bold" style="font-size:14em;left:2.214em;top:16.571em;width:14.286em;height:2.000em">Email address</div>
+                  <div class="si-el si-input" style="font-size:16em;left:1.938em;top:16.375em;width:19.188em;height:2.562em">Enter your email address</div>
+                  <div class="si-el si-left si-bold" style="font-size:14em;left:2.214em;top:21.929em;width:14.286em;height:2.000em">Password</div>
+                  <div class="si-el si-input" style="font-size:16em;left:1.938em;top:21.062em;width:19.188em;height:2.562em">Enter your password</div>
+                  <div class="si-el si-button si-blue" style="font-size:16em;left:1.938em;top:24.562em;width:19.188em;height:2.562em">Sign in</div>
+                  <div class="si-el si-muted" style="font-size:12em;left:0.000em;top:36.417em;width:30.667em;height:2.000em">By submitting, I accept Zillow's <span class="si-navy">terms of use</span>.</div>
+                  <div class="si-el si-bold si-navy" style="font-size:14em;left:0.000em;top:33.071em;width:26.286em;height:2.000em">Forgot your password?</div>
+                  <div class="si-el si-rule" style="font-size:1em;left:31.000em;top:512.000em;width:308.000em;height:1.000em"></div>
+                  <div class="si-el " style="font-size:14em;left:0.000em;top:37.429em;width:26.286em;height:2.000em">Or connect with:</div>
+                  <div class="si-el si-button si-black" style="font-size:14em;left:2.214em;top:39.786em;width:21.929em;height:2.643em">Continue with Apple</div>
+                  <div class="si-el si-button si-fb" style="font-size:14em;left:2.214em;top:43.000em;width:21.929em;height:2.643em">Continue with Facebook</div>
+                  <div class="si-el si-button si-white" style="font-size:14em;left:2.214em;top:46.214em;width:21.929em;height:2.643em">Continue with Google</div>
+                </div>
+                <div class="si-screen si-after" role="img" aria-label="Redesigned sign-in screen with one email field, a Continue button and three matching social buttons">
+                  <div class="si-el si-status" style="font-size:16em;left:0.000em;top:0.000em;width:23.000em;height:3.125em"><span>9:41</span><span class="si-icons"><svg viewBox="0 0 48 14" width="100%" fill="currentColor" aria-hidden="true"><path d="M0 10h3v3H0zM5 7h3v6H5zM10 4h3v9h-3zM15 1h3v12h-3z"/><path d="M29 13l-3-3.3a4.4 4.4 0 016 0zM23.6 7a8 8 0 0110.800 0l-1.700 1.800a5.6 5.6 0 00-7.400 0zM21 4.200a12 12 0 0116 0l-1.700 1.800a9.5 9.5 0 00-12.600 0z"/><rect x="40" y="3" width="8" height="10" rx="0" opacity="0"/></svg><span class="si-battery"></span></span></div>
+                  <div class="si-el si-urlbar" style="font-size:11em;left:0.000em;top:68.091em;width:33.455em;height:4.455em">zillow.com</div>
+                  <img class="si-el" src="images/signin/logo.png" alt="" style="left:39em;top:139em;width:111em">
+                  <div class="si-el si-left si-heavy" style="font-size:19em;left:2.158em;top:9.632em;width:10.526em;height:2.000em">Sign in</div>
+                  <div class="si-el si-field" style="font-size:16em;left:2.562em;top:17.188em;width:17.812em;height:2.875em">Email address</div>
+                  <div class="si-el si-button si-disabled" style="font-size:14em;left:2.929em;top:24.000em;width:20.357em;height:3.214em">Continue</div>
+                  <div class="si-el si-left" style="font-size:14em;left:2.929em;top:28.143em;width:20.357em;height:2.000em">New to Zillow? <span class="si-link">Create account</span></div>
+                  <div class="si-el si-or" style="font-size:14em;left:2.929em;top:31.857em;width:20.357em;height:2.000em">OR</div>
+                  <div class="si-el si-social" style="font-size:14em;left:2.929em;top:35.929em;width:20.357em;height:3.214em"><img src="images/signin/google.png" alt="">Continue with Google</div>
+                  <div class="si-el si-social" style="font-size:14em;left:2.929em;top:40.286em;width:20.357em;height:3.214em"><img src="images/signin/apple.png" alt="">Continue with Apple</div>
+                  <div class="si-el si-social" style="font-size:14em;left:2.929em;top:44.571em;width:20.357em;height:3.214em"><img src="images/signin/facebook.png" alt="">Continue with Facebook</div>
+                  <div class="si-el si-left" style="font-size:12em;left:3.417em;top:56.667em;width:25.000em;height:2.000em">By submitting, I accept Zillow's <span class="si-link">terms of use</span></div>
+                </div>
+              </div>
+              <div class="si-spots si-before">
+                <div class="si-spot" style="top:23.43%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-before-1" aria-label="Note 1: Two paths up front">1</button><div class="si-tip" id="si-tip-before-1" role="note" hidden><strong>Two paths up front</strong><span>People had to pick between signing in and creating an account.</span></div></div>
+                <div class="si-spot" style="top:44.74%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-before-2" aria-label="Note 2: Password first">2</button><div class="si-tip" id="si-tip-before-2" role="note" hidden><strong>Password first</strong><span>Email and password were asked for together.</span></div></div>
+                <div class="si-spot" style="top:72.06%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-before-3" aria-label="Note 3: Competing buttons">3</button><div class="si-tip" id="si-tip-before-3" role="note" hidden><strong>Competing buttons</strong><span>Three social options in three different styles.</span></div></div>
+              </div>
+              <div class="si-spots si-after">
+                <div class="si-spot" style="top:25.31%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-after-1" aria-label="Note 1: Direct messaging">1</button><div class="si-tip" id="si-tip-after-1" role="note" hidden><strong>Direct messaging</strong><span>The heading says what to do.</span></div></div>
+                <div class="si-spot" style="top:37.34%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-after-2" aria-label="Note 2: Identifier first">2</button><div class="si-tip" id="si-tip-after-2" role="note" hidden><strong>Identifier first</strong><span>One field, so the next step can be personalized and more secure.</span></div></div>
+                <div class="si-spot" style="top:65.79%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-after-3" aria-label="Note 3: Social, cleaned up">3</button><div class="si-tip" id="si-tip-after-3" role="note" hidden><strong>Social, cleaned up</strong><span>One consistent style that supports the main action.</span></div></div>
+              </div>
+            </div>
+          </div>
+          <ol class="si-notes si-before">
+            <li><span class="si-num">1</span><div><strong>Two paths up front</strong><span>People had to pick between signing in and creating an account.</span></div></li>
+            <li><span class="si-num">2</span><div><strong>Password first</strong><span>Email and password were asked for together.</span></div></li>
+            <li><span class="si-num">3</span><div><strong>Competing buttons</strong><span>Three social options in three different styles.</span></div></li>
+          </ol>
+          <ol class="si-notes si-after">
+            <li><span class="si-num">1</span><div><strong>Direct messaging</strong><span>The heading says what to do.</span></div></li>
+            <li><span class="si-num">2</span><div><strong>Identifier first</strong><span>One field, so the next step can be personalized and more secure.</span></div></li>
+            <li><span class="si-num">3</span><div><strong>Social, cleaned up</strong><span>One consistent style that supports the main action.</span></div></li>
+          </ol>
         </div>
 
         <div class="ppage-text-section">
-          <p class="ppage-body">The team updated the visual design bringing it into a more modern visual aesthetic that matched where the rest of Zillow was headed.</p>
-          <p class="ppage-body">In the new design, we sought to incorporate direct, and actionable messaging that clearly stated to the user what they should do.</p>
-          <p class="ppage-body">We also incorporated an identifier first sign-in method to allow for greater personalization and more security in handling customer data.</p>
+          <span class="ppage-meta-label">Decision 1</span>
+          <h2 class="ppage-subhead">Ask who you are first</h2>
+          <p class="ppage-body">We moved to identifier-first sign-in, which allows more personalization and safer handling of customer data. We paired it with direct messaging that tells people what to do next, in a visual style that matched where the rest of Zillow was headed.</p>
         </div>
 
-        <!-- Showcase -->
         <div class="ppage-showcase">
           <img class="ppage-showcase-media" src="images/ZillowSignIn3.jpg" alt="Redesigned sign-in on mobile web and desktop">
         </div>
 
         <div class="ppage-text-section">
-          <p class="ppage-body">On desktop, we incorporated new visual imagery to evoke a sense of home with customers. The component was built to allow for easy updating of the image or the ability to remove it depending on the context.</p>
-          <p class="ppage-body">Introducing one-time passcode on Zillow Home Loans led to a:</p>
+          <span class="ppage-meta-label">Decision 2</span>
+          <h2 class="ppage-subhead">Start passwordless with Home Loans</h2>
+          <p class="ppage-body">Home Loans was a business priority, and it collects sensitive information such as Social Security numbers and financial details, so it needed stronger security. We partnered with the team to introduce one-time passcode there first.</p>
           <ul>
-            <li class="ppage-stat">35% reduction in sign-in drop off</li>
+            <li class="ppage-stat">35% reduction in sign-in drop-off</li>
             <li class="ppage-stat">18% increase in qualified leads</li>
           </ul>
         </div>
 
-        <!-- Showcase -->
-        <div class="ppage-showcase" style="max-height: 600px;">
-          <img class="ppage-showcase-media" src="images/ZillowSignIn5.gif" alt="Confirming a home tour request on a phone" style="height: auto; object-fit: contain;">
-        </div>
-
         <div class="ppage-text-section">
           <span class="ppage-meta-label">Touring</span>
-          <p class="ppage-body">After experimenting with one-time passcode on Zillow Home Loans it was introduced to the touring experience. This test led to a:</p>
+          <h2 class="ppage-subhead">Testing it on tours</h2>
+          <p class="ppage-body">We then brought one-time passcode to the touring experience. This test led to a:</p>
           <ul>
             <li class="ppage-stat">13.5% increase in connections</li>
             <li class="ppage-stat">2.35% decrease in tour submits</li>
@@ -126,14 +285,27 @@
           <p class="ppage-body">We expected tour submits to dip, since verification added new friction. The 2.35% decrease stayed within our 5% “do no harm” limit.</p>
         </div>
 
-        <!-- Showcase -->
+        <div class="ppage-showcase" style="max-height: 600px;">
+          <img class="ppage-showcase-media" src="images/ZillowSignIn5.gif" alt="Confirming a home tour request on a phone" style="height: auto; object-fit: contain;">
+        </div>
+
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Decision 3</span>
+          <h2 class="ppage-subhead">Two sign-in forms, chosen by context</h2>
+          <p class="ppage-body">One design didn’t fit every moment. In modal flows, sign-in opened in a new browser window, so people kept their context and didn’t lose their place. For full-screen and top-navigation experiences, a full-screen form was the better fit.</p>
+        </div>
+
         <div class="ppage-showcase">
           <img class="ppage-showcase-media" src="images/ZillowSignIn6.jpg" alt="Sign-in toolkit layout beside the passkey sign-in screen">
         </div>
 
         <div class="ppage-text-section">
-          <span class="ppage-meta-label">Next Steps</span>
-          <p class="ppage-body">After the team's work with Zillow Home Loans and touring, I created a toolkit for other teams to leverage, allowing them to self-serve and free up time on our team to dedicate to more strategic initiatives.</p>
+          <span class="ppage-meta-label">Scaling it</span>
+          <p class="ppage-body">I created a sign-in toolkit so other teams could learn how to authenticate users in their own flows and serve themselves, freeing our team for more strategic work. I also served as the company’s subject matter expert on sign-in, teaching others how it works.</p>
+        </div>
+
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Next steps</span>
           <p class="ppage-body">Our North Star for sign-in was always to test new and innovative methods, and at the time of this experiment that was by introducing Passkeys. Passkeys launched on Zillow Home Loans in December 2025.</p>
         </div>
 
@@ -162,5 +334,7 @@
 
   <script src="js/script.js"></script>
   <script src="js/project.js"></script>
+  <script src="js/signin-demo.js"></script>
+  <script src="js/signin-flow.js"></script>
 </body>
 </html>

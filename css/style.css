@@ -637,6 +637,13 @@ body {
   gap: 10px;
 }
 
+.ppage-subhead {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--foreground);
+}
+
 .ppage-body {
   font-size: 1rem;
   line-height: 1.7;
