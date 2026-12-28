@@ -57,6 +57,9 @@ document.querySelectorAll('.sf').forEach(function (flow) {
     } else {
       later(wait - 250, function () { press(screen); });
     }
+    const step = steps[index];
+    step.style.setProperty('--dur', wait + 'ms');
+    step.classList.add('is-playing');
     later(wait, function () { go(index + 1); });
   }
 
@@ -65,7 +68,12 @@ document.querySelectorAll('.sf').forEach(function (flow) {
     index = (next + screens.length) % screens.length;
     reset(screens[index], !playing);
     screens.forEach(function (s, i) { s.classList.toggle('is-active', i === index); });
-    steps.forEach(function (s, i) { s.setAttribute('aria-current', i === index ? 'step' : 'false'); });
+    steps.forEach(function (s, i) {
+      s.setAttribute('aria-current', i === index ? 'step' : 'false');
+      s.classList.toggle('is-done', i < index);
+      s.classList.remove('is-playing');
+    });
+    void steps[index].offsetWidth; // so replaying the same step restarts its fill
     caption.textContent = steps[index].dataset.caption;
     if (playing && visible) run();
   }

@@ -210,11 +210,16 @@ button.si-el.is-pressed { transform: scale(.96); }
 .sf-face.is-done .sf-smile { opacity: 0; }
 .sf-face.is-done .sf-check { opacity: 1; stroke-dashoffset: 0; transition: stroke-dashoffset .45s ease; }
 .sf-caption { min-height: 3em; max-width: 32em; text-align: center; font-size: 0.9375rem; line-height: 1.5; }
-.sf-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }
-.sf-steps { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }
-.sf-step { font: 500 0.8125rem/1 Inter, sans-serif; color: #fff; background: transparent; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; padding: 9px 13px; cursor: pointer; }
-.sf-step[aria-current="step"] { background: #fff; border-color: #fff; color: #052a3d; }
+/* Progress bar: one segment per screen; the current one fills as it plays */
+.sf-controls { width: 100%; max-width: 420px; }
+.sf-steps { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px; }
+.sf-step { display: flex; flex-direction: column; gap: 9px; padding: 8px 0; font: 500 0.75rem/1 Inter, sans-serif; text-align: center; color: rgba(255,255,255,.5); background: none; border: 0; cursor: pointer; }
+.sf-step::before { content: ""; height: 3px; border-radius: 3px; background: linear-gradient(rgba(255,255,255,.4), rgba(255,255,255,.4)) left / 0 100% no-repeat rgba(255,255,255,.12); }
+.sf-step.is-done::before, .sf-step[aria-current="step"]::before { background-size: 100% 100%; }
+.sf-step.is-playing::before { animation: sf-fill var(--dur) linear both; }
+.sf-step[aria-current="step"], .sf-step:hover { color: rgba(255,255,255,.85); }
 .sf-step:focus-visible { outline: 2px solid #7ec3ff; outline-offset: 2px; }
+@keyframes sf-fill { from { background-size: 0 100%; } to { background-size: 100% 100%; } }
 @media (max-width: 767px) {
   .ppage-hero.sf { height: auto; padding-top: 24px; }
   .sf-phone { width: min(264px, 64vw); }
