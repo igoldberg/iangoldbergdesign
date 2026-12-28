@@ -1,6 +1,51 @@
 document.addEventListener('DOMContentLoaded', function () {
 
   // ------------------------------------------------
+  // No widows: join the last two words of every text block
+  // with a non-breaking space. Runs first, so the homepage
+  // intro stores the joined text before it types it out.
+  // ------------------------------------------------
+  function joinLastWords(el) {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    let text = '';
+    while (walker.nextNode()) {
+      nodes.push({ node: walker.currentNode, start: text.length });
+      text += walker.currentNode.nodeValue;
+    }
+
+    const match = text.match(/(\S+)([ \t\r\n]+)(\S+)\s*$/);
+    // Very long pairs are left alone so they can't overflow a phone
+    if (!match || match[1].length + match[3].length > 26) return;
+
+    const from = match.index + match[1].length;
+    const to = from + match[2].length;
+    let placed = false;
+    nodes.forEach(function (item) {
+      const value = item.node.nodeValue;
+      const a = Math.max(from - item.start, 0);
+      const b = Math.min(to - item.start, value.length);
+      if (a >= b) return;
+      item.node.nodeValue = value.slice(0, a) + (placed ? '' : '\u00a0') + value.slice(b);
+      placed = true;
+    });
+  }
+
+  const inlineDisplay = /^(inline|contents)/;
+  document.querySelectorAll('body *').forEach(function (el) {
+    if (el.closest('svg, script, style, button, h1, h2, h3, h4, .site-nav, .sf, .si-phone')) return; // headings use CSS balance
+    if (!el.matches('.content')) {
+      if (inlineDisplay.test(getComputedStyle(el).display)) return;
+      // Only the innermost blocks, so a container doesn't count twice
+      const holdsBlocks = Array.from(el.children).some(function (child) {
+        return !inlineDisplay.test(getComputedStyle(child).display);
+      });
+      if (holdsBlocks) return;
+    }
+    joinLastWords(el);
+  });
+
+  // ------------------------------------------------
   // Hamburger menu
   // ------------------------------------------------
   const hamburger = document.getElementById('nav-hamburger');

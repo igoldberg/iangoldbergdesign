@@ -224,3 +224,12 @@ button.si-el.is-pressed { transform: scale(.96); }
 }
 .sf-island, .sf-home { border-radius: 100em; }
 .sf-screen .si-urlbar { z-index: 1; background: #fff; }
+
+/* Decision 3: full screen redirect and browser pop-up */
+.sm-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; }
+@media (min-width: 1100px) { .sm-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } }
+.sm figcaption { margin-bottom: 10px; font-size: 1rem; font-weight: 600; }
+.sm-art { display: block; width: 100%; height: auto; font-family: Inter, sans-serif; border: 1px solid rgba(0,0,0,.08); border-radius: 8px; box-shadow: 0 8px 22px rgba(0,0,0,.08); }
+.sm-notes { display: flex; flex-direction: column; gap: 16px; margin-top: 16px; }
+.sm-notes h4 { margin-bottom: 6px; font-size: 0.6875rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-foreground); }
+.sm-notes ul { display: flex; flex-direction: column; gap: 4px; padding-left: 1.1em; list-style: disc; font-size: 0.875rem; line-height: 1.5; }

@@ -53,6 +53,10 @@ body {
   text-wrap: balance;
 }
 
+/* Body copy: avoid a lone last word (js/script.js covers older browsers) */
+p, li, figcaption { text-wrap: pretty; }
+h1, h2, h3, h4 { text-wrap: balance; }
+
 /* ------------------------------------------------
    Nav — jessicaprost.xyz exact
    Fixed top, scroll-hide, name + pill buttons
@@ -609,9 +613,9 @@ body {
   line-height: 1.5;
 }
 
-/* ── Scrollable right content: cols 7–13 ── */
+/* ── Scrollable right content: cols 6–12 ── */
 .ppage-content {
-  grid-column: 7 / span 7;
+  grid-column: 6 / -1;
   display: flex;
   flex-direction: column;
   gap: 48px;
@@ -624,6 +628,10 @@ body {
   letter-spacing: -0.02em;
   color: var(--foreground);
 }
+
+/* Smaller headlines on narrow screens, so none strands a single word */
+@media (max-width: 1023px) { .ppage-section-title { font-size: 2rem; } }
+@media (max-width: 767px)  { .ppage-section-title { font-size: 1.75rem; } }
 
 .ppage-text-group {
   display: flex;
@@ -652,9 +660,10 @@ body {
 }
 
 .ppage-stat {
-  font-size: 1.375rem;
-  font-weight: 700;
-  line-height: 1.7;
+  /* Same type style as .ppage-subhead */
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
   padding-top: 20px;
   color: var(--foreground);
   list-style: disc;
@@ -662,7 +671,7 @@ body {
 }
 
 .ppage-stat + .ppage-stat {
-  padding-top: 0;
+  padding-top: 8px;
 }
 
 .ppage-list {
