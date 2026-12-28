@@ -154,7 +154,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // ------------------------------------------------
   // Expandable section — jacobheftmann.com exact
-  // Typewriter reveal, progressive sub-content,
+  // Word-by-word fade, progressive sub-content,
   // old paragraphs fade to gray
   // ------------------------------------------------
 
@@ -165,41 +165,47 @@ document.addEventListener('DOMContentLoaded', function () {
     el.hidden = true;
   });
 
-  // Typewriter-reveal the first content span on page load (no click required)
+  // Fade in the first content span on page load (no click required)
   const introSection = document.getElementById('section-intro');
   if (introSection) {
     const firstContent = introSection.querySelector('.content:not(.sub-content)');
     if (firstContent) {
-      const fullHTML = firstContent.dataset.fullHtml;
-      const plainText = getPlainText(fullHTML);
       introSection.classList.add('is-open');
-      typeWriter(firstContent, plainText, function () {
-        firstContent.innerHTML = fullHTML;
-      });
+      fadeInWords(firstContent, firstContent.dataset.fullHtml);
     }
   }
 
-  // Word-by-word typewriter (80ms per word)
-  function typeWriter(element, plainText, callback) {
-    const words = plainText.match(/\S+\s*/g) || [];
-    let i = 0;
-    element.textContent = '';
+  // The whole paragraph is laid out at once, so nothing moves while
+  // the words fade in one after another. Links fade as a single word.
+  function fadeInWords(element, html) {
+    element.innerHTML = html;
     element.hidden = false;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-    (function type() {
-      if (i < words.length) {
-        element.textContent += words[i++];
-        setTimeout(type, 80);
-      } else {
-        setTimeout(function () { if (callback) callback(); }, 50);
+    let count = 0;
+    function fade(el) {
+      el.classList.add('fade-word');
+      el.style.animationDelay = (count++ * 30) + 'ms';
+    }
+    Array.from(element.childNodes).forEach(function (node) {
+      if (node.nodeType !== Node.TEXT_NODE) {
+        fade(node);
+        return;
       }
-    })();
-  }
-
-  function getPlainText(html) {
-    const div = document.createElement('div');
-    div.innerHTML = html;
-    return div.textContent || '';
+      const parts = document.createDocumentFragment();
+      // Split on ordinary spaces only, so non-breaking pairs stay together
+      node.nodeValue.split(/([ \t\r\n]+)/).forEach(function (part) {
+        if (!part.trim()) {
+          parts.appendChild(document.createTextNode(part));
+          return;
+        }
+        const word = document.createElement('span');
+        word.textContent = part;
+        fade(word);
+        parts.appendChild(word);
+      });
+      node.replaceWith(parts);
+    });
   }
 
   // Handle "↓" expand links — reveal next sub-content block
@@ -247,18 +253,19 @@ document.addEventListener('DOMContentLoaded', function () {
       return;
     }
 
-    const fullHTML = nextBlock.dataset.fullHtml;
-    const plainText = getPlainText(fullHTML);
-
     // Fade out the current paragraph and flip arrow up
     currentBlock.classList.add('is-old-paragraph');
     link.innerHTML = link.innerHTML.replace('↓', '↑');
 
-    // Animate in the next block
-    nextBlock.innerHTML = '';
-    typeWriter(nextBlock, plainText, function () {
-      nextBlock.innerHTML = fullHTML;
-    });
+    // Bring in the next block, easing its space open
+    fadeInWords(nextBlock, nextBlock.dataset.fullHtml);
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      nextBlock.style.overflow = 'hidden';
+      nextBlock.animate(
+        [{ height: '0px' }, { height: nextBlock.offsetHeight + 'px' }],
+        { duration: 350, easing: 'ease' }
+      ).onfinish = function () { nextBlock.style.overflow = ''; };
+    }
   });
 
 });
