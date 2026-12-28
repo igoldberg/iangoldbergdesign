@@ -139,6 +139,15 @@
 .si-tip strong { display: block; font-size: 0.875rem; font-weight: 600; line-height: 1.35; }
 .si-tip span { display: block; margin-top: 4px; font-size: 0.8125rem; line-height: 1.5; color: #55524d; }
 
+/* Yahoo phone screens match the capture's shape */
+.si-mobile .si-phone { aspect-ratio: 562 / 1014; }
+/* Inset the capture so the rounded corners don't clip its header */
+.si-mobile .si-screen { background: #fff; }
+.si-mobile .si-screen img { box-sizing: border-box; padding: 14px 8px 0; object-fit: contain; object-position: top; }
+.si.si-sage[data-view="after"] .si-stage { background: #d3ddd9; }
+.si-sage .si-spots.si-after .si-mark { background: #1c1b19; color: #fff; box-shadow: 0 0 0 4px rgba(28,27,25,.16); }
+.si-sage .si-spots.si-after .si-mark:focus-visible { outline-color: #0041d9; }
+
 /* Narrow columns: centre the phone and open tooltips below the marker */
 @media (max-width: 1100px) {
   .si-stage { justify-content: center; padding: 24px 0; }

@@ -14,11 +14,12 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
 
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/signin-demo.css">
 </head>
 <body>
 
@@ -66,30 +67,59 @@
 
           <div class="ppage-text-section">
             <span class="ppage-meta-label">Challenge</span>
-            <p class="ppage-body">Yahoo Small Business, a 20+ year old e-commerce and website-building platform was struggling to keep up due to an increase in competitors, and a brand that lacked clear differentiation.</p>
+            <p class="ppage-body">Yahoo Small Business had a deep history, starting with Yahoo’s purchase of GeoCities, but it was struggling. Competitors such as Squarespace and Wix offered easy website and ecommerce tools, and the brand lacked clear differentiation.</p>
           </div>
 
           <div class="ppage-text-section">
-            <span class="ppage-meta-label">Solution</span>
-            <p class="ppage-body">Our team elevated the presales experience by developing a clean aesthetic and versatile site that is flexible to the changing business goals and metrics at Yahoo Small Business, with an added emphasis on product education.</p>
+            <span class="ppage-meta-label">Goal</span>
+            <p class="ppage-body">Refine a 20+ year old brand and elevate the presales experience with a clean, versatile site that could flex with changing business goals and do more to explain the product.</p>
           </div>
         </div>
 
-        <!-- Showcase -->
-        <div class="ppage-showcase">
-          <img class="ppage-showcase-media" src="images/YSB2.jpg" alt="Redesigned homepage on desktop and mobile, “Give your website a good home”">
+        <!-- Before / after -->
+        <div class="si si-sage si-mobile" data-view="after">
+          <div class="si-bar">
+            <div class="si-toggle" role="group" aria-label="Compare homepages">
+              <button type="button" data-view="before" aria-pressed="false">Original</button>
+              <button type="button" data-view="after" aria-pressed="true">Redesign</button>
+            </div>
+            <span class="si-hint">Select a number for detail</span>
+          </div>
+          <div class="si-stage">
+            <div class="si-device">
+              <div class="si-phone">
+                <div class="si-screen si-before" role="img" aria-label="Old Yahoo Small Business mobile homepage with a photo headline and three orange buttons"><img src="images/ysb/before.jpg" alt="" style="width:100%;height:100%"></div>
+                <div class="si-screen si-after" role="img" aria-label="Redesigned mobile homepage, “Give your website a good home”, with one button and a collage of a coffee shop owner"><img src="images/ysb/after.jpg" alt="" style="width:100%;height:100%"></div>
+              </div>
+              <div class="si-spots si-before">
+                <div class="si-spot" style="top:14%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-before-1" aria-label="Note 1: Actions buried in imagery">1</button><div class="si-tip" id="si-tip-before-1" role="note" hidden><strong>Actions buried in imagery</strong><span>The headline and buttons sit on a busy photo.</span></div></div>
+                <div class="si-spot" style="top:36%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-before-2" aria-label="Note 2: Three buttons at once">2</button><div class="si-tip" id="si-tip-before-2" role="note" hidden><strong>Three buttons at once</strong><span>No single clear place to start.</span></div></div>
+                <div class="si-spot" style="top:84%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-before-3" aria-label="Note 3: Product out of sight">3</button><div class="si-tip" id="si-tip-before-3" role="note" hidden><strong>Product out of sight</strong><span>Nothing on screen shows what you can build.</span></div></div>
+              </div>
+              <div class="si-spots si-after">
+                <div class="si-spot" style="top:15%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-after-1" aria-label="Note 1: Message first">1</button><div class="si-tip" id="si-tip-after-1" role="note" hidden><strong>Message first</strong><span>A clear headline leads the screen.</span></div></div>
+                <div class="si-spot" style="top:34.5%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-after-2" aria-label="Note 2: One clear action">2</button><div class="si-tip" id="si-tip-after-2" role="note" hidden><strong>One clear action</strong><span>A single button: “Choose a plan”.</span></div></div>
+                <div class="si-spot" style="top:55%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-after-3" aria-label="Note 3: Owners at the center">3</button><div class="si-tip" id="si-tip-after-3" role="note" hidden><strong>Owners at the center</strong><span>Photography layered with elements from their trade.</span></div></div>
+              </div>
+            </div>
+          </div>
+          <ol class="si-notes si-before">
+            <li><span class="si-num">1</span><div><strong>Actions buried in imagery</strong><span>The headline and buttons sit on a busy photo.</span></div></li>
+            <li><span class="si-num">2</span><div><strong>Three buttons at once</strong><span>No single clear place to start.</span></div></li>
+            <li><span class="si-num">3</span><div><strong>Product out of sight</strong><span>Nothing on screen shows what you can build.</span></div></li>
+          </ol>
+          <ol class="si-notes si-after">
+            <li><span class="si-num">1</span><div><strong>Message first</strong><span>A clear headline leads the screen.</span></div></li>
+            <li><span class="si-num">2</span><div><strong>One clear action</strong><span>A single button: “Choose a plan”.</span></div></li>
+            <li><span class="si-num">3</span><div><strong>Owners at the center</strong><span>Photography layered with elements from their trade.</span></div></li>
+          </ol>
         </div>
 
         <div class="ppage-text-section">
-          <p class="ppage-body">The site's highly visual, tactile look and feel was designed to speak to small business owners. Collages of owner photos layered with familiar elements from their vocations are seen throughout the website flow.</p>
-        </div>
-
-        <div class="ppage-text-group">
-          <span class="ppage-meta-label">Process</span>
-          <h2 class="ppage-subhead">Three principles to design by</h2>
-          <div class="ppage-text-section">
-            <p class="ppage-body">The team iterated on the design, keeping in mind three key principles and values defined with their team: consistency, a clean, open design, and always bringing it back to the small business owner.</p>
-          </div>
+          <span class="ppage-meta-label">Decision 1</span>
+          <h2 class="ppage-subhead">Settle the visual style with three principles</h2>
+          <p class="ppage-body">The biggest decision was what the site should look like. Through iteration and discussions with Yahoo leadership, we landed on three principles: consistency, a clean and open design, and always bringing it back to the small business owner.</p>
+          <p class="ppage-body">They led to a highly visual, tactile style, with collages of owner photos layered with familiar elements from their trades.</p>
         </div>
 
         <!-- Side-by-side showcase -->
@@ -102,12 +132,55 @@
           </div>
         </div>
 
-        <div class="ppage-text-group">
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Decision 2</span>
+          <h2 class="ppage-subhead">Build it from components</h2>
+          <p class="ppage-body">We built the site as a series of components, which kept pages consistent and easier to develop while leaving room to grow. Working sessions with Yahoo’s product and development teams established the content types and what each module could do.</p>
+        </div>
+
+        <div class="ysb-system">
+          <div class="ysb-row">
+            <span class="ysb-group">Brand</span>
+            <ul class="ysb-strip">
+              <li style="background:#050DB0;color:#fff">#050DB0</li>
+              <li style="background:#2542C7;color:#fff">#2542C7</li>
+              <li style="background:#4965DE;color:#fff">#4965DE</li>
+              <li style="background:#1015AA;color:#fff">#1015AA</li>
+              <li style="background:#545454;color:#fff">#545454</li>
+            </ul>
+          </div>
+          <div class="ysb-row">
+            <span class="ysb-group">Status</span>
+            <ul class="ysb-strip">
+              <li style="background:#00CD90;color:#111">#00CD90</li>
+              <li style="background:#FFC60C;color:#111">#FFC60C</li>
+              <li style="background:#FE4709;color:#fff">#FE4709</li>
+              <li style="background:#4965DE;color:#fff">#4965DE</li>
+              <li style="background:#C4CCD2;color:#111">#C4CCD2</li>
+            </ul>
+          </div>
+          <div class="ysb-row">
+            <span class="ysb-group">Neutrals</span>
+            <ul class="ysb-strip">
+              <li style="background:#212F40;color:#fff">#212F40</li>
+              <li style="background:#5E6870;color:#fff">#5E6870</li>
+              <li style="background:#ACB6BF;color:#111">#ACB6BF</li>
+              <li style="background:#E9EFF4;color:#111">#E9EFF4</li>
+              <li style="background:#F8FAFB;color:#111">#F8FAFB</li>
+            </ul>
+          </div>
+          <ul class="ysb-type">
+            <li><span class="ysb-h1" aria-hidden="true">Aa</span><strong>Heading 1</strong><span>Gotham Bold 60/72</span></li>
+            <li><span class="ysb-h2" aria-hidden="true">Aa</span><strong>Heading 2</strong><span>Gotham Bold 40/47</span></li>
+            <li><span class="ysb-p1" aria-hidden="true">Aa</span><strong>Paragraph</strong><span>Gotham Book 20/35</span></li>
+            <li><span class="ysb-cite" aria-hidden="true">Aa</span><strong>Citation</strong><span>Gotham Book 16/22</span></li>
+          </ul>
+        </div>
+
+        <div class="ppage-text-section">
           <span class="ppage-meta-label">Photography</span>
           <h2 class="ppage-subhead">Real owners, in their own workspaces</h2>
-          <div class="ppage-text-section">
-            <p class="ppage-body">Through my art direction, we met with and captured Yahoo Small Business customers in their work environments, bringing a humanism and depth to the presales experience and marketing materials.</p>
-          </div>
+          <p class="ppage-body">Through my art direction, we met with and captured Yahoo Small Business customers in their work environments, bringing a humanism and depth to the presales experience and marketing materials.</p>
         </div>
 
         <!-- 2x2 showcase grid -->
@@ -130,12 +203,10 @@
           </div>
         </div>
 
-        <div class="ppage-text-group">
-          <span class="ppage-meta-label">Conversion Funnel</span>
-          <h2 class="ppage-subhead">Carrying the experience into the funnel</h2>
-          <div class="ppage-text-section">
-            <p class="ppage-body">Upon completion of the presales experience, I assisted in the design of Yahoo Small Business's conversion funnel.</p>
-          </div>
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Conversion funnel</span>
+          <h2 class="ppage-subhead">Carrying the experience into checkout</h2>
+          <p class="ppage-body">After the presales site, I worked on the conversion funnel. We applied the new styles to checkout and worked with Yahoo to define states and interactions for each use case.</p>
         </div>
 
         <!-- Showcase -->
@@ -143,18 +214,28 @@
           <video aria-label="Mobile domain purchase flow" class="ppage-showcase-media" src="images/YSB9.mp4" autoplay loop muted playsinline></video>
         </div>
 
-        <div class="ppage-text-group">
-          <span class="ppage-meta-label">Marketing Materials</span>
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Marketing materials</span>
           <h2 class="ppage-subhead">One identity across every channel</h2>
-          <div class="ppage-text-section">
-            <p class="ppage-body">Under my leadership, Yahoo Small Business expanded their marketing through display advertising and on social platforms. We introduced video and motion graphics to platforms like Pinterest and Instagram.</p>
-            <p class="ppage-body">Prior to our collaboration, each page or campaign was a different project for Yahoo Small Business. Now they had a consistent look-and-feel and brand identity that could be applied across assets and channels of all kinds, from web to email to print marketing materials, treating small businesses like the big deal they are.</p>
-          </div>
+          <p class="ppage-body">Under my leadership, Yahoo Small Business expanded their marketing through display advertising and on social platforms. We introduced video and motion graphics to platforms like Pinterest and Instagram.</p>
+          <p class="ppage-body">Before our collaboration, each page or campaign was a separate project. Now one look and brand identity could be applied from web to email to print.</p>
         </div>
 
         <!-- Showcase -->
         <div class="ppage-showcase">
           <video aria-label="Yahoo Small Business social ad, “Get your business online”" class="ppage-showcase-media" src="images/YSB10.mp4" autoplay loop muted playsinline></video>
+        </div>
+
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Leading the work</span>
+          <h2 class="ppage-subhead">An embedded team, and better feedback</h2>
+          <p class="ppage-body">I was an embedded member of the Yahoo team while at Ready State, and led my Ready State colleagues. I managed a junior designer who followed my direction, especially in executing marketing materials.</p>
+          <p class="ppage-body">Across Ready State’s wider design team, I also introduced a new design review system. A “do, try, consider” framework made feedback actionable, and people could give it in person or later on printed sheets if they weren’t comfortable speaking up.</p>
+        </div>
+
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Results</span>
+          <p class="ppage-body">Feedback was very positive, and as a result of the work Yahoo extended our contract. That led to the conversion funnel and more marketing and photoshoot work.</p>
         </div>
 
         <!-- Next project -->
@@ -182,5 +263,6 @@
 
   <script src="js/script.js"></script>
   <script src="js/project.js"></script>
+  <script src="js/signin-demo.js"></script>
 </body>
 </html>

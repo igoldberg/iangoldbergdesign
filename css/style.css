@@ -932,3 +932,23 @@ h1, h2, h3, h4 { text-wrap: balance; }
 /* Homepage intro: words fade in without moving anything */
 .fade-word { animation: word-in .5s ease both; }
 @keyframes word-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* Yahoo color and type system, drawn in HTML so it stays sharp */
+.ysb-system { --ysb-font: "Gotham", "Montserrat", var(--font-sans); }
+.ysb-system ul { list-style: none; margin: 0; padding: 0; }
+.ysb-row { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 12px; align-items: center; margin-bottom: 6px; }
+.ysb-group { font-size: 12px; opacity: .6; }
+.ysb-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-radius: 6px; overflow: hidden; box-shadow: 0 0 0 1px rgba(0,0,0,.08); }
+.ysb-strip li { height: 34px; display: flex; align-items: flex-end; padding: 0 6px 4px; font-size: 10px; }
+.ysb-type { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 20px !important; }
+.ysb-type li { display: flex; flex-direction: column; font-size: 12px; line-height: 1.5; }
+.ysb-type li > span:last-child { opacity: .6; }
+.ysb-type li > span:first-child { font-family: var(--ysb-font); line-height: 1.2; height: 48px; display: flex; align-items: flex-end; margin-bottom: 6px; color: #000; }
+.ysb-type .ysb-h1 { font-weight: 700; font-size: 40px; }
+.ysb-type .ysb-h2 { font-weight: 700; font-size: 30px; }
+.ysb-type .ysb-p1 { font-size: 22px; }
+.ysb-type .ysb-cite { font-size: 17px; }
+@media (max-width: 600px) {
+  .ysb-row { grid-template-columns: 1fr; gap: 4px; }
+  .ysb-type { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
