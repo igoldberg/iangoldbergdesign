@@ -34,6 +34,33 @@ document.addEventListener('DOMContentLoaded', function () {
     }, 500);
   }
 
+  // ------------------------------------------------
+  // Ease in sections that start below the screen.
+  // Skipped when the visitor asks for reduced motion.
+  // ------------------------------------------------
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        revealObserver.unobserve(el);
+        el.classList.add('is-visible');
+        // Drop the classes afterwards so tooltips can overlap neighbours again
+        el.addEventListener('transitionend', function done(e) {
+          if (e.target !== el) return;
+          el.classList.remove('reveal', 'is-visible');
+          el.removeEventListener('transitionend', done);
+        });
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+
+    document.querySelectorAll('.ppage-content > *').forEach(function (el) {
+      if (el.getBoundingClientRect().top < window.innerHeight) return;
+      el.classList.add('reveal');
+      revealObserver.observe(el);
+    });
+  }
+
   const lightbox     = document.getElementById('lightbox');
   const mediaWrap    = document.getElementById('lightbox-media-wrap');
   const closeBtn     = document.getElementById('lightbox-close');
