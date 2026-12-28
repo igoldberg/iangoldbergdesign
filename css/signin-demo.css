@@ -1,4 +1,4 @@
-/* Before / after sign-in comparison (zillow-signin.html) */
+/* Before / after comparison (zillow-signin.html, zillow-onboarding.html) */
 .si { display: flex; flex-direction: column; gap: 14px; }
 
 .si-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
@@ -30,6 +30,8 @@
   transition: background-color .35s ease;
 }
 .si[data-view="after"] .si-stage { background: #052a3d; }
+/* Stage colour follows the project: onboarding is tan */
+.si.si-tan[data-view="after"] .si-stage { background: #eae3e0; }
 
 /* Phone keeps the original 368x798 proportions. Inside it, 1em = 1px of the original. */
 .si-device { position: relative; width: 250px; flex: none; }
@@ -105,9 +107,11 @@
   transition: transform .15s ease;
 }
 .si-spots.si-after .si-mark { background: #7ec3ff; color: #04202f; box-shadow: 0 0 0 4px rgba(126,195,255,.35); }
+.si-tan .si-spots.si-after .si-mark { background: #1c1b19; color: #fff; box-shadow: 0 0 0 4px rgba(28,27,25,.16); }
 .si-mark:hover, .si-mark[aria-expanded="true"] { transform: scale(1.15); }
 .si-mark:focus-visible { outline: 2px solid #0041d9; outline-offset: 5px; }
 .si-spots.si-after .si-mark:focus-visible { outline-color: #fff; }
+.si-tan .si-spots.si-after .si-mark:focus-visible { outline-color: #0041d9; }
 .si-tip {
   position: absolute;
   z-index: 2;

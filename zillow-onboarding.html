@@ -19,6 +19,7 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/signin-demo.css">
 </head>
 <body>
 
@@ -113,8 +114,43 @@
           <p class="ppage-body">We also looked beyond the setup flow: one-off questions at the right moment would confirm what we thought we knew about movers, store it in one profile and keep next steps relevant as their needs changed.</p>
         </div>
 
-        <div class="ppage-showcase">
-          <img class="ppage-showcase-media" src="images/ZillowOnboarding4.jpg" alt="Original and redesigned onboarding question, with illustrations and clearer buttons">
+        <!-- Before / after -->
+        <div class="si si-tan" data-view="after">
+          <div class="si-bar">
+            <div class="si-toggle" role="group" aria-label="Compare onboarding screens">
+              <button type="button" data-view="before" aria-pressed="false">Original</button>
+              <button type="button" data-view="after" aria-pressed="true">Redesign</button>
+            </div>
+            <span class="si-hint">Select a number for detail</span>
+          </div>
+          <div class="si-stage">
+            <div class="si-device">
+              <div class="si-phone">
+                <div class="si-screen si-before" role="img" aria-label="Original onboarding question asking for moving status, with four text buttons"><img src="images/onboarding/before.jpg" alt="" style="width:100%;height:100%"></div>
+                <div class="si-screen si-after" role="img" aria-label="Redesigned onboarding question, step 1 of 5, with illustrated choices for buy, rent, sell and look around, plus Skip and Next buttons"><img src="images/onboarding/after.jpg" alt="" style="width:100%;height:100%"></div>
+              </div>
+              <div class="si-spots si-before">
+                <div class="si-spot" style="top:14.7%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-before-1" aria-label="Note 1: Unlabeled progress">1</button><div class="si-tip" id="si-tip-before-1" role="note" hidden><strong>Unlabeled progress</strong><span>Dots on a bar don’t say how many steps there are.</span></div></div>
+                <div class="si-spot" style="top:20.7%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-before-2" aria-label="Note 2: Formal question">2</button><div class="si-tip" id="si-tip-before-2" role="note" hidden><strong>Formal question</strong><span>It asks for a “moving status” and then has to explain why.</span></div></div>
+                <div class="si-spot" style="top:43.9%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-before-3" aria-label="Note 3: Text-only answers">3</button><div class="si-tip" id="si-tip-before-3" role="note" hidden><strong>Text-only answers</strong><span>Four look-alike buttons to read through.</span></div></div>
+              </div>
+              <div class="si-spots si-after">
+                <div class="si-spot" style="top:20.7%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-after-1" aria-label="Note 1: Conversational messaging">1</button><div class="si-tip" id="si-tip-after-1" role="note" hidden><strong>Conversational messaging</strong><span>The question sounds like a person asking.</span></div></div>
+                <div class="si-spot" style="top:45.0%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-after-2" aria-label="Note 2: Illustrative iconography">2</button><div class="si-tip" id="si-tip-after-2" role="note" hidden><strong>Illustrative iconography</strong><span>Each choice can be picked out at a glance.</span></div></div>
+                <div class="si-spot" style="top:92.2%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-after-3" aria-label="Note 3: Clear CTAs">3</button><div class="si-tip" id="si-tip-after-3" role="note" hidden><strong>Clear CTAs</strong><span>Skip and Next make both ways forward obvious.</span></div></div>
+              </div>
+            </div>
+          </div>
+          <ol class="si-notes si-before">
+            <li><span class="si-num">1</span><div><strong>Unlabeled progress</strong><span>Dots on a bar don’t say how many steps there are.</span></div></li>
+            <li><span class="si-num">2</span><div><strong>Formal question</strong><span>It asks for a “moving status” and then has to explain why.</span></div></li>
+            <li><span class="si-num">3</span><div><strong>Text-only answers</strong><span>Four look-alike buttons to read through.</span></div></li>
+          </ol>
+          <ol class="si-notes si-after">
+            <li><span class="si-num">1</span><div><strong>Conversational messaging</strong><span>The question sounds like a person asking.</span></div></li>
+            <li><span class="si-num">2</span><div><strong>Illustrative iconography</strong><span>Each choice can be picked out at a glance.</span></div></li>
+            <li><span class="si-num">3</span><div><strong>Clear CTAs</strong><span>Skip and Next make both ways forward obvious.</span></div></li>
+          </ol>
         </div>
 
         <div class="ppage-text-section">
@@ -152,5 +188,6 @@
 
   <script src="js/script.js"></script>
   <script src="js/project.js"></script>
+  <script src="js/signin-demo.js"></script>
 </body>
 </html>
