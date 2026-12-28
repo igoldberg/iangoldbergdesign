@@ -148,6 +148,16 @@
 .si-sage .si-spots.si-after .si-mark { background: #1c1b19; color: #fff; box-shadow: 0 0 0 4px rgba(28,27,25,.16); }
 .si-sage .si-spots.si-after .si-mark:focus-visible { outline-color: #0041d9; }
 
+/* RecycleSmart desktop screens: full width, tooltips beside the marker */
+.si-wide .si-stage { justify-content: center; padding: 56px 24px; }
+.si-wide .si-device { width: 82%; }
+.si-wide .si-phone { aspect-ratio: 930 / 730; border-radius: 8px; }
+.si-wide .si-tip { left: auto; right: 24px; top: -22px; width: 210px; }
+.si-wide .si-tip::before { top: 14px; bottom: auto; right: auto; left: 100%; border-width: 8px 0 8px 8px; border-color: transparent transparent transparent #fff; }
+.si.si-sky[data-view="after"] .si-stage { background: #c9d8e8; }
+.si-sky .si-spots.si-after .si-mark { background: #1c1b19; color: #fff; box-shadow: 0 0 0 4px rgba(28,27,25,.16); }
+.si-sky .si-spots.si-after .si-mark:focus-visible { outline-color: #0041d9; }
+
 /* Narrow columns: centre the phone and open tooltips below the marker */
 @media (max-width: 1100px) {
   .si-stage { justify-content: center; padding: 24px 0; }
@@ -157,6 +167,7 @@
 }
 /* Phones: notes stay listed under the image, so the numbers are labels only */
 .si-notes { display: none; }
+@media (max-width: 1100px) { .si-wide .si-device { width: 86%; } .si-wide .si-stage { padding: 40px 16px; } }
 @media (max-width: 767px) {
   .si-hint, .si-tip { display: none; }
   .si-mark { pointer-events: none; }
