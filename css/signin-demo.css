@@ -32,6 +32,7 @@
 .si[data-view="after"] .si-stage { background: #052a3d; }
 /* Stage colour follows the project: onboarding is tan */
 .si.si-tan[data-view="after"] .si-stage { background: #eae3e0; }
+.si.si-teal[data-view="after"] .si-stage { background: #005152; }
 
 /* Phone keeps the original 368x798 proportions. Inside it, 1em = 1px of the original. */
 .si-device { position: relative; width: 250px; flex: none; }

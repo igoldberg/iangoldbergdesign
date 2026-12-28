@@ -19,6 +19,7 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/signin-demo.css">
 </head>
 <body>
 
@@ -73,47 +74,95 @@
             <p class="ppage-body">The opportunity was to transform these pages into genuine market education resources, meeting users at a moment in their home search and giving them a reason to stay and engage.</p>
           </div>
 
-          <!-- Solution -->
           <div class="ppage-text-section">
-            <span class="ppage-meta-label">Solution</span>
-            <p class="ppage-body">Redesign Zillow's Home Values pages to deliver the market intelligence users were actually searching for; surfacing richer neighborhood data, local market trends, and key takeaways through new content modules. Alongside the educational content, we introduced connection points to local agents and home loan officers, turning a high-intent but previously dead-end page into an engagement surface.</p>
+            <span class="ppage-meta-label">Goal</span>
+            <p class="ppage-body">Improve the quality and relevance of Home Values pages, turn a dead end into a point of connection, and lift search ranking and click-through rate.</p>
           </div>
         </div>
 
-        <!-- Showcase -->
-        <div class="ppage-showcase">
-          <img class="ppage-showcase-media" src="images/HomeValues2.jpg" alt="Original and redesigned Home Values pages, showing clearer data hierarchy, illustration and new modules">
+        <!-- Before / after -->
+        <div class="si si-teal" data-view="after">
+          <div class="si-bar">
+            <div class="si-toggle" role="group" aria-label="Compare Home Values pages">
+              <button type="button" data-view="before" aria-pressed="false">Original</button>
+              <button type="button" data-view="after" aria-pressed="true">Redesign</button>
+            </div>
+            <span class="si-hint">Select a number for detail</span>
+          </div>
+          <div class="si-stage">
+            <div class="si-device">
+              <div class="si-phone">
+                <div class="si-screen si-before" role="img" aria-label="Original Home Values page with small figures, a “No data” forecast and lists of links"><img src="images/home-values/before.jpg" alt="" style="width:100%;height:100%"></div>
+                <div class="si-screen si-after" role="img" aria-label="Redesigned Home Values page with a large home value, illustration and an explanation of the Zillow Home Value Index"><img src="images/home-values/after.jpg" alt="" style="width:100%;height:100%"></div>
+              </div>
+              <div class="si-spots si-before">
+                <div class="si-spot" style="top:22%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-before-1" aria-label="Note 1: Numbers with no story">1</button><div class="si-tip" id="si-tip-before-1" role="note" hidden><strong>Numbers with no story</strong><span>The home value sits in small type with little context.</span></div></div>
+                <div class="si-spot" style="top:48%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-before-2" aria-label="Note 2: Gaps in the data">2</button><div class="si-tip" id="si-tip-before-2" role="note" hidden><strong>Gaps in the data</strong><span>“No data” is all the forecast says.</span></div></div>
+                <div class="si-spot" style="top:71.7%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-before-3" aria-label="Note 3: A dead end">3</button><div class="si-tip" id="si-tip-before-3" role="note" hidden><strong>A dead end</strong><span>One button, then lists of links.</span></div></div>
+              </div>
+              <div class="si-spots si-after">
+                <div class="si-spot" style="top:33%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-after-1" aria-label="Note 1: Hierarchy of data">1</button><div class="si-tip" id="si-tip-after-1" role="note" hidden><strong>Hierarchy of data</strong><span>The home value is the first thing you see.</span></div></div>
+                <div class="si-spot" style="top:51.5%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-after-2" aria-label="Note 2: Illustrative style">2</button><div class="si-tip" id="si-tip-after-2" role="note" hidden><strong>Illustrative style</strong><span>Illustration guides you through the market story.</span></div></div>
+                <div class="si-spot" style="top:64.7%"><button type="button" class="si-mark" aria-expanded="false" aria-controls="si-tip-after-3" aria-label="Note 3: Additional modules">3</button><div class="si-tip" id="si-tip-after-3" role="note" hidden><strong>Additional modules</strong><span>New content explains what the numbers mean.</span></div></div>
+              </div>
+            </div>
+          </div>
+          <ol class="si-notes si-before">
+            <li><span class="si-num">1</span><div><strong>Numbers with no story</strong><span>The home value sits in small type with little context.</span></div></li>
+            <li><span class="si-num">2</span><div><strong>Gaps in the data</strong><span>“No data” is all the forecast says.</span></div></li>
+            <li><span class="si-num">3</span><div><strong>A dead end</strong><span>One button, then lists of links.</span></div></li>
+          </ol>
+          <ol class="si-notes si-after">
+            <li><span class="si-num">1</span><div><strong>Hierarchy of data</strong><span>The home value is the first thing you see.</span></div></li>
+            <li><span class="si-num">2</span><div><strong>Illustrative style</strong><span>Illustration guides you through the market story.</span></div></li>
+            <li><span class="si-num">3</span><div><strong>Additional modules</strong><span>New content explains what the numbers mean.</span></div></li>
+          </ol>
         </div>
 
-        <!-- Showcase -->
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Decision 1</span>
+          <h2 class="ppage-subhead">Tell a story with the data</h2>
+          <p class="ppage-body">In early iterations, we explored data-driven layouts that resembled other Zillow pages, a version connected to a user’s home search, and a more illustrative, narrative-based direction. We landed on the story-driven approach.</p>
+        </div>
+
+        <div class="ppage-showcase">
+          <img class="ppage-showcase-media" src="images/HomeValues3.jpg" alt="Three explored directions side by side: data-driven, connected to search, and illustrative">
+        </div>
+
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Decision 2</span>
+          <h2 class="ppage-subhead">Teach the market, not just the price</h2>
+          <p class="ppage-body">We surfaced richer neighborhood data, local market trends and key takeaways through new modules, including market temperature, and introduced people to the Zillow Home Value Index to build trust in it.</p>
+        </div>
+
+        <div class="ppage-showcase">
+          <video aria-label="New market overview, data explainer and market temperature modules" class="ppage-showcase-media" src="images/HomeValues5.mp4" autoplay loop muted playsinline></video>
+        </div>
+
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Decision 3</span>
+          <h2 class="ppage-subhead">Give people a next step</h2>
+          <p class="ppage-body">Connection points to local agents and home loan officers helped users move from passive research to confident next steps.</p>
+        </div>
+
+        <div class="ppage-showcase">
+          <img class="ppage-showcase-media" src="images/home-values/next-step.jpg" alt="Two phone screens: talk to a local agent, and get pre-qualified for a home loan">
+        </div>
+
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Leading the work</span>
+          <h2 class="ppage-subhead">One strategy for visuals and content</h2>
+          <p class="ppage-body">As design lead, I led the visual and content strategy update, working with product and marketing partners and exploring how data could be shown to build trust and relevance.</p>
+        </div>
+
+        <div class="ppage-text-section">
+          <span class="ppage-meta-label">Final design</span>
+          <h2 class="ppage-subhead">One story on every screen</h2>
+          <p class="ppage-body">We carried the story-driven approach across mobile web and desktop.</p>
+        </div>
+
         <div class="ppage-showcase">
           <img class="ppage-showcase-media" src="images/HomeValues4.jpg" alt="Redesigned Home Values page on mobile web and desktop">
-        </div>
-
-        <div class="ppage-text-section">
-          <p class="ppage-body">Visually, we introduced an illustrative style with a clearer hierarchy of data in addition to the new modules.</p>
-        </div>
-
-        <!-- Showcase -->
-        <div class="ppage-showcase">
-          <img class="ppage-showcase-media" src="images/HomeValues3.jpg" alt="Market overview and market temperature modules">
-        </div>
-
-        <div class="ppage-text-section">
-          <span class="ppage-meta-label">Early Sketches</span>
-          <h2 class="ppage-subhead">From data layouts to illustration</h2>
-          <p class="ppage-body">In early iterations, we explored a range of directions from data driven layouts that resembled other Zillow pages, connecting the Home Values page to a user's search, to the more illustrative-based direction we landed on.</p>
-        </div>
-
-        <!-- Showcase -->
-        <div class="ppage-showcase">
-          <video aria-label="Three explored directions: data-driven, connected to search, and illustrative" class="ppage-showcase-media" src="images/HomeValues5.mp4" autoplay loop muted playsinline></video>
-        </div>
-
-        <div class="ppage-text-section">
-          <span class="ppage-meta-label">Final Design</span>
-          <h2 class="ppage-subhead">Treating the data as a story</h2>
-          <p class="ppage-body">We treated the data as a story, introducing modules like market temperature and agent connections to help users move from passive research to confident next steps, while building trust in Zillow's home value index along the way.</p>
         </div>
 
         <!-- Next project -->
@@ -141,5 +190,6 @@
 
   <script src="js/script.js"></script>
   <script src="js/project.js"></script>
+  <script src="js/signin-demo.js"></script>
 </body>
 </html>
