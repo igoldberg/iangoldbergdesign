@@ -952,3 +952,9 @@ h1, h2, h3, h4 { text-wrap: balance; }
   .ysb-row { grid-template-columns: 1fr; gap: 4px; }
   .ysb-type { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Earlier work: smaller cards, three to a row */
+@media (min-width: 768px) {
+  .layout-stacked .earlier-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .earlier-list .project-image-wrap { height: 260px; }
+}
