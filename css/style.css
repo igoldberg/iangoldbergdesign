@@ -297,7 +297,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
   display: inline;
   font-size: 1.75rem;
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.35;
   letter-spacing: -0.02em;
   color: var(--foreground);
 }
@@ -326,7 +326,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
 .content {
   font-size: 1.75rem;
   font-weight: 500;
-  line-height: 1.2;
+  line-height: 1.35;
   letter-spacing: -0.02em;
   color: rgb(92, 99, 112);
   text-indent: 0;
