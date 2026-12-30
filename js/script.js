@@ -269,3 +269,6 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
 });
+
+// Footer year stays current
+document.querySelectorAll(".footer-year").forEach(function (el) { el.textContent = new Date().getFullYear(); });
