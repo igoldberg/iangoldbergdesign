@@ -690,6 +690,10 @@ h1, h2, h3, h4 { text-wrap: balance; }
   color: var(--muted-foreground);
 }
 
+/* Tiles that hold words rather than numbers */
+.ppage-tiles-words { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); margin: 32px 0 38px; }
+.ppage-tiles-words .ppage-tile strong { font-size: 1.0625rem; line-height: 1.35; text-wrap: balance; }
+
 /* Sections ease in as they are scrolled to (added by project.js) */
 .reveal { opacity: 0; transform: translateY(16px); transition: opacity .5s ease, transform .5s ease; }
 .reveal.is-visible { opacity: 1; transform: none; }
